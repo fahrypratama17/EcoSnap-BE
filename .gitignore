@@ -1,2 +1,25 @@
 .idea
 .idea/*
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*-firebase-adminsdk-*.json
+
+# Build output
+/bin/
+
+# Executables produced by local Go builds
+/app.exe
+/seed-partners.exe
+*.test.exe
+
+# Newman CI tooling dependencies
+/scripts/newman/node_modules/
+
+# Python AI service local environments and caches
+/ai-service/.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
